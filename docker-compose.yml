@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - STUDENT_NAME=Maroua Akchour
+    depends_on:
+      - redis
+  redis:
+    image: redis:alpine
